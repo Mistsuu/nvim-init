@@ -41,9 +41,9 @@ _.server_configurations = {
   {
     "qmlls",
     opts = {
-      cmd = { "qmlls6", "-E" }
+      cmd = { "qmlls6", "-E" } -- needs to install qmlls6 seperately
     }
-  }
+  },
 }
 
 -- more configurations here
