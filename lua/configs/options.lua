@@ -46,3 +46,13 @@ vim.o.sessionoptions="blank,buffers,curdir,folds,help,tabpages,winsize,winpos,te
 -- All floating windows are rounded
 vim.o.winborder = 'rounded'
 
+-- Set custom filetype renderings
+vim.filetype.add({
+  pattern = {
+    [".*%.c%.j2"] = { "c.jinja", { priority = 10 } },
+    [".*%.h%.j2"] = { "c.jinja", { priority = 10 } },
+    [".*%.cu%.j2"] = { "cuda.jinja", { priority = 10 } },
+    [".*%.cuh%.j2"] = { "cuda.jinja", { priority = 10 } },
+  },
+})
+
